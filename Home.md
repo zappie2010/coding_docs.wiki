@@ -1,31 +1,34 @@
 Welcome to the coding_docs wiki!
 
 
-Rule 에 대한 정리
+### Rule 에 대한 정리
 https://github.com/cline/prompts/tree/main/.clinerules
 
-프롬프트 가이드
+https://cursor.directory/
+
+
+### 프롬프트 가이드
 https://docs.cline.bot/prompting/prompt-engineering-guide
 
 https://github.com/cline/cline/blob/main/.clinerules/workflows/pr-review.md
 
-/smol vs /newtask 
+### /smol vs /newtask 
 https://docs.cline.bot/features/slash-commands/smol
 
 
-worktrees
+### worktrees
 
-https://cursor.directory/
 
-모노레포에서 사용시...
+
+### 모노레포에서 사용시...
 https://docs.cline.bot/features/multiroot-workspace
 https://code.visualstudio.com/docs/editing/workspaces/multi-root-workspaces
 
 
-Cline Memory Bank
+### Cline Memory Bank
 https://docs.cline.bot/prompting/cline-memory-bank
 
-사용 후기
+#### 사용 후기
 https://www.reddit.com/r/CLine/comments/1izl4wk/cline_and_memorybank_experiences_latest_build_w/?tl=ko
 
 나 기억 저장소 방식은 버리고 clinerules만 쓰고 있어. 기억 저장소는 토큰을 너무 많이 잡아먹고, 매번 작업 시작 전에 읽는 것도 시간 낭비 같아서.

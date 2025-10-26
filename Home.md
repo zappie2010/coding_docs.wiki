@@ -4,8 +4,9 @@ Welcome to the coding_docs wiki!
 ### Rule 에 대한 정리
 https://github.com/cline/prompts/tree/main/.clinerules
 
-https://cursor.directory/
-
+- https://cursor.directory/
+- https://github.com/PatrickJS/awesome-cursorrules
+- https://cursorrules.org/
 
 ### 프롬프트 가이드
 https://docs.cline.bot/prompting/prompt-engineering-guide

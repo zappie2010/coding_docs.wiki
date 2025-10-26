@@ -2,7 +2,6 @@
 
 ---
 
-```markdown
 # 🧩 Cline Rules 가이드
 
 > **Cline Rules**는 프로젝트나 팀의 **암묵적 개발 관행을 명시적으로 문서화**하여  
@@ -97,7 +96,6 @@ your-project/
 │   └── 03-database.md
 └── src/
 
-````
 
 ### 전역(Global) 규칙 (개인용)
 - macOS/Linux: `~/Documents/Cline/Rules`
@@ -120,7 +118,6 @@ your-project/
 
 ## 📄 8. 예시: `01-coding.md`
 
-```markdown
 # Coding Guidelines
 
 ## General
@@ -135,7 +132,6 @@ your-project/
 ## Error Handling
 - try-except는 최소 범위로 한정한다.
 - 예외 발생 시 logger.warning 또는 logger.error 사용.
-````
 
 ---
 

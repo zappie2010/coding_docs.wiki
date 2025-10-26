@@ -147,12 +147,3 @@ your-project/
 > `.clinerules/` 디렉터리는 **버전 관리(Git)**에 포함시켜
 > 팀원 전원이 동일한 규칙을 공유하도록 설정하세요.
 
-```
-
----
-
-원하신다면 위 Markdown을  
-- **Notion / GitHub Wiki / 내부 Confluence용 포맷**  
-중 하나로 자동 변환해드릴 수도 있습니다.  
-어디에 올릴 계획이신가요?
-```

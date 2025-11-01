@@ -23,22 +23,4 @@ Composer 모델
 
 
 
-✅ git worktree 방식
-```bash
-cd project-main
-git worktree add ../project-feature feature
-```
-- .git 폴더는 하나만 존재
-- feature 폴더에는 .git 대신 .git **파일(포인터)**만 들어 있음
-- 모든 커밋, 브랜치, 원격 정보는 동일하게 공유
-- 새로운 브랜치를 바로 쓸 수 있음 (fetch 불필요)
-
-📘 결론
-git clone
-→ 완전히 독립된 복제본이 필요할 때 (예: 실험용 repo, 외부 협력자용)
-
-git worktree
-→ 같은 저장소에서 여러 브랜치를 동시에 다뤄야 할 때
-(예: hotfix와 feature를 병렬 작업, 여러 AI 에이전트가 같은 repo 수정)
-
 

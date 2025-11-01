@@ -21,6 +21,7 @@ Composer 모델
 <img width="1508" height="698" alt="image" src="https://github.com/user-attachments/assets/9f76b2b9-689a-4b27-8ab9-5fa5dc76a0c4" />
 
 
+<img width="1467" height="663" alt="image" src="https://github.com/user-attachments/assets/cb953745-922b-451c-a087-52c0b3446b45" />
 
 
 

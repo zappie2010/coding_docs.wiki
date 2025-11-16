@@ -100,3 +100,31 @@ Cursor는 `git worktree`를
 * Best-of-N → 모델별 품질 비교 및 결과 통합
 
 
+[초기화 스크립트](https://cursor.com/ko/docs/configuration/worktrees#-1)
+.cursor/worktrees.json 파일을 수정해 worktree 설정을 사용자화할 수 있습니다. Cursor는 다음 순서로 이 파일을 찾습니다.
+
+worktree 경로
+프로젝트 루트 경로
+[구성 옵션](https://cursor.com/ko/docs/configuration/worktrees#-2)
+worktrees.json 파일은 다음 세 가지 구성 키를 지원합니다:
+
+setup-worktree-unix: macOS/Linux용 명령 또는 스크립트 경로. 유닉스 계열 시스템에서는 setup-worktree보다 우선합니다.
+setup-worktree-windows: Windows용 명령 또는 스크립트 경로. Windows에서는 setup-worktree보다 우선합니다.
+setup-worktree: 모든 운영체제에서 사용하는 일반적인 폴백(fallback).
+각 키는 다음 중 하나를 받을 수 있습니다:
+
+셸 명령 배열 - 워크트리에서 순차적으로 실행
+문자열 파일 경로 - .cursor/worktrees.json 기준의 스크립트 파일 상대 경로
+
+```
+{
+  "setup-worktree": [
+    "echo \"Worktree path: <$ROOT_WORKTREE_PATH>\" > env_path.md",
+    "touch test.md"
+  ],
+  "setup-worktree-windows": [
+    "npm install"
+  ]
+}
+
+```
